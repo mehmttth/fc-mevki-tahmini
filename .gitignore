@@ -1,8 +1,14 @@
 # Yalnız teslim edilen dosyalar yüklenir
 /*
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/requirements.txt
 !/Mevki-tahmini.ipynb
 !/Rapor.pdf
 !/gorseller/
+!/data/
+/data/*
+!/data/raw/
+/data/raw/*
+!/data/raw/all_fifa_players.csv
