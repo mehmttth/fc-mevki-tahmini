@@ -1,0 +1,8 @@
+# Yalnız teslim edilen dosyalar yüklenir
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/Mevki-tahmini.ipynb
+!/Rapor.pdf
+!/gorseller/
