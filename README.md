@@ -2,7 +2,8 @@
 
 Bir futbolcunun FC'deki beceri puanlarına bakarak mevkisini tahmin eden ders projesi (Yapay Zekaya Giriş).
 
-Bütün kod ve çıktılar: [Mevki-tahmini.ipynb](Mevki-tahmini.ipynb)
+- [Mevki-tahmini.ipynb](Mevki-tahmini.ipynb): bütün kod ve çıktılar
+- [Rapor.pdf](Rapor.pdf): 3 sayfalık rapor
 
 ## Veri
 
